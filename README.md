@@ -156,7 +156,7 @@ Cambiar colores o estilos
 Busca las clases de Tailwind (ej: bg-slate-900) y reemplázalas por los colores deseados según la documentación de Tailwind CSS.
 
 Autor: [Tu Nombre]
-Fecha: Noviembre 2024
+Fecha: Noviembre 2025
 
 👤 Autor
 
