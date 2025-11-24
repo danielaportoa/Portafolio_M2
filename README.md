@@ -26,7 +26,7 @@ HTML5 Estructura Semántica Base del DOM y contenedores principales.
 Tailwind CSS: Framework de utilidades para el estilizado rápido y responsivo.
 JavaScript (ES6+): Lógica de estado y manejo de eventos.
 
-Documentación Técnica: ShopOnline
+Documentación Técnica: E-Commerce
 
 1. Visión General del Proyecto
 
@@ -60,7 +60,7 @@ Lógica y Control
 
 Maneja el estado, el enrutamiento simulado y la manipulación del DOM.
 
-Lucide Icons
+Iconos 8
 
 Iconografía
 
@@ -155,8 +155,6 @@ Cambiar colores o estilos
 
 Busca las clases de Tailwind (ej: bg-slate-900) y reemplázalas por los colores deseados según la documentación de Tailwind CSS.
 
-Autor: [Tu Nombre]
-Fecha: Noviembre 2024
 
 👤 Autor
 
@@ -165,6 +163,17 @@ Daniela Porto Aguilera
 GitHub: @danielaportoa
 
 Este proyecto es parte del portafolio del curso de Talento Digital.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
